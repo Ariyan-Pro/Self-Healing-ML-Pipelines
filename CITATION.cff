@@ -12,7 +12,7 @@
   ],
   "license": "MIT",
   "repository-code": "https://github.com/yourusername/self-healing-ml-pipelines",
-  "abstract": "A hybrid control system for autonomous ML operations that guarantees safe recovery from drift and anomalies through a combination of rule-based safety mechanisms and contextual bandit optimization, with full audit trails and empirical validation.",
+  "abstract": "A hybrid control system for autonomous ML operations that applies rule-based and bandit-driven recovery actions from drift and anomalies through a combination of rule-based safety mechanisms and contextual bandit optimization, with full audit trails and empirical validation.",
   "keywords": [
     "machine-learning",
     "mlops",

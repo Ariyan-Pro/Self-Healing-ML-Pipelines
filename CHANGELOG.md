@@ -3,11 +3,11 @@
 All notable changes to the Self-Healing ML Pipelines project will be documented in this file.
 
 ## [v0.1-safe-autonomy] - 2026-01-28
-### 🎉 Initial Production-Ready Release
-**This release marks the transition from research prototype to production-ready system.**
+### 🎉 Initial Prototype Release
+**This release marks the transition from research prototype to prototype system.**
 
 ### 🏗️ Architecture
-- **Hybrid Control System**: Rules + Contextual Bandits with safety guarantees
+- **Hybrid Control System**: Rules + Contextual Bandits with safety constraints
 - **6-Layer Control Loop**: Inference → Monitoring → Detection → Decision → Healing → Explain
 - **Deterministic Fallbacks**: Confidence gating (80% minimum), cooldown periods (30 minutes)
 

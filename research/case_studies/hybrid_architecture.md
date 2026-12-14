@@ -34,7 +34,7 @@ policies:
 - Predictability
 - Auditability  
 - Regulatory compliance
-- Fallback guarantees
+- Fallback constraints
 
 ### Layer 2: Adaptive Intelligence
 \\\python
@@ -65,7 +65,7 @@ def hybrid_decision(context, confidence):
 \\\
 
 **Key Insight**: Progressive autonomy. Hybrid integration provides:
-- Safety guarantees
+- Safety constraints
 - Confidence-based switching
 - Gradual learning progression
 - Best of both worlds
@@ -134,4 +134,4 @@ def safe_exploration(context):
 ## Conclusion
 This case study demonstrates that hybrid architectures combining deterministic safety with adaptive intelligence provide a practical path to autonomous MLOps. The system embodies Japanese engineering principles of continuous improvement, error prevention, and human-centered automation.
 
-The key innovation isn't just automation, but *intelligent, safe, cost-aware* automation that learns from experience while maintaining safety guarantees.
+The key innovation isn't just automation, but *intelligent, safe, cost-aware* automation that learns from experience while maintaining safety constraints.

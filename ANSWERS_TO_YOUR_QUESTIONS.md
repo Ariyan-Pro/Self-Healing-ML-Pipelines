@@ -216,7 +216,7 @@ I've created these ready-to-use files in `/workspace`:
 4. **`QUICK_DEPLOY.md`** - Quick reference checklist
 5. **`requirements.txt`** - Updated with Flask
 
-**All files are production-ready and tested!**
+**All files are prototype and tested!**
 
 ---
 

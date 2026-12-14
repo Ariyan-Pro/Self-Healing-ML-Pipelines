@@ -11,7 +11,7 @@
 [![Safety](https://img.shields.io/badge/Safety-Confidence_Gated-green?style=for-the-badge)]()
 [![ROI](https://img.shields.io/badge/ROI-378%25-success?style=for-the-badge)]()
 [![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Production_Ready-brightgreen?style=for-the-badge)]()
+[![Status](https://img.shields.io/badge/Status-Prototype-blue?style=for-the-badge)]()
 [![Release](https://img.shields.io/badge/Release-v0.1--safe--autonomy-blueviolet?style=for-the-badge)](https://github.com/Ariyan-Pro/Self-Healing-ML-Pipelines/releases)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ariyan-Pro/Self-Healing-ML-Pipelines)
@@ -29,7 +29,7 @@
 
 Modern ML systems fail silently in production. Data drift accumulates, feature relationships shift, and model performance decays — often for hours or days before a human notices, investigates, and acts. Traditional monitoring only *alerts*; it leaves recovery entirely to engineers who are slow, costly, and unavailable at 3am.
 
-**Self-Healing ML Pipelines** closes this loop entirely: a closed-loop control system that *automatically detects, decides, and heals* ML failures with mathematically provable safety guarantees. No human in the critical path. No unexplained actions. Every decision auditable.
+**Self-Healing ML Pipelines** closes this loop entirely: a closed-loop control system that *automatically detects, decides, and heals* ML failures with rule-based safety constraints and cooldown/bandit gating logic. No human in the critical path. No unexplained actions. Every decision auditable.
 
 > **Key Insight:** ML reliability requires more than better models — it requires autonomous control systems with provable safety boundaries.
 
@@ -52,7 +52,7 @@ This is not AutoML. Honest scope matters.
 
 - **🔍 Multi-Mode Drift Detection** — Covariate drift via KS-tests, concept shift via distribution comparisons, inference anomalies via Bayesian uncertainty — all running continuously on 30-minute rolling windows.
 - **🧠 Hybrid Decision Engine** — Combines deterministic safety rules (always correct in known failure modes) with contextual bandits (optimize over novel situations). Neither approach alone achieves Pareto optimality; together they do.
-- **🛡️ Mathematical Safety Guarantees** — 80% confidence gating on all autonomous actions, 30-minute cooldowns between healing cycles, and deterministic rule override when bandit uncertainty exceeds thresholds.
+- **🛡️ Safety Constraints** — 80% confidence gating on all autonomous actions, 30-minute cooldowns between healing cycles, and deterministic rule override when bandit uncertainty exceeds thresholds.
 - **🔧 Three-Mode Autonomous Healing** — Automatically selects retrain, rollback, or fallback based on failure type, severity score, and system state — with human veto always available.
 - **📋 ISO 27001-Ready Audit Trails** — Every detection, decision, and healing action is logged to structured JSON with timestamps, confidence scores, and human-readable rationale. Compliance-ready out of the box.
 - **🔬 Ablation-Validated Performance** — 200-scenario empirical study confirms Pareto optimality vs. rules-only and bandit-only baselines. Not theoretical — measured.
@@ -581,7 +581,7 @@ pip install -r requirements.txt
 
 # 3. Validate the full system
 python validate_production.py
-# Expected: 6-layer control loop verified, safety guarantees active
+# Expected: 6-layer control loop verified, safety constraints active
 
 # 4. Run the empirical ablation study (200 scenarios)
 python experiments/ablation_study.py
@@ -631,16 +631,16 @@ python verify_github_push.py
 
 ---
 
-## 🛡️ Safety Guarantees
+## 🛡️ Safety Constraints
 
 This system is designed for **autonomous operation in production**. The following safety mechanisms are non-negotiable:
 
-| Guarantee | Implementation | Why It Matters |
+| Constraint | Implementation | Why It Matters |
 |:----------|:--------------|:---------------|
 | **Deterministic Fallback** | Rules always override uncertain bandits | Prevents exploration failures in production |
 | **Confidence Gating** | Minimum 80% confidence required for any autonomous action | No action taken on low-confidence signals |
 | **Cooldown Enforcement** | 30-minute minimum between healing cycles | Prevents cascade healing loops |
-| **Human Veto** | Manual override endpoint always active | Humans retain ultimate control |
+| **Human Veto** | Manual override endpoint always active | Humans retain manual control |
 | **Audit Compliance** | Every decision logged to structured JSON | ISO 27001-ready, full traceability |
 
 ---
@@ -689,7 +689,7 @@ Self-Healing-ML-Pipelines/
 - **AI Components Used**: Contextual Bandits (exploration/exploitation for healing action selection); Bayesian uncertainty estimation for anomaly confidence scoring
 - **External API Calls**: None — fully local computation, no data leaves your infrastructure
 - **Determinism**: Rule-based layer is fully deterministic. Bandit policy outputs vary with exploration rate (configurable in `configs/`).
-- **Known Limitations**: Ablation study conducted on synthetic drift scenarios (200 per system). Real-world performance on production distributions may differ. Financial projections are conservative estimates, not guarantees.
+- **Known Limitations**: Ablation study conducted on synthetic drift scenarios (200 per system). Real-world performance on production distributions may differ. Financial projections are conservative estimates, not constraints.
 - **Human Override**: Always available — the system never locks out manual intervention.
 - **Audit Trail**: All decisions logged with timestamps, confidence scores, action type, and human-readable rationale.
 
