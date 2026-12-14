@@ -711,7 +711,7 @@ To cite this work:
 
 ```bibtex
 @software{self_healing_ml_pipelines,
-  author = {Ariyan Pro},
+  author = {Ariyan Nadeem},
   title  = {Self-Healing ML Pipelines: Hybrid Control Framework for Safe Autonomous ML Operations},
   year   = {2026},
   url    = {https://github.com/Ariyan-Pro/Self-Healing-ML-Pipelines}
@@ -754,7 +754,7 @@ Please do **not** open public issues for security vulnerabilities. Report privat
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 [Ariyan Pro](https://github.com/Ariyan-Pro)
+[MIT](LICENSE) © 2026 [Ariyan Nadeem](https://github.com/Ariyan-Pro)
 
 ---
 
