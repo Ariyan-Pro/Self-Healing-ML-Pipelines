@@ -60,7 +60,7 @@ python app.py --port 8080
 - Runs your Flask API server
 - Provides public URL (no localhost needed)
 - Free tier available
-- Perfect for your use case
+- suitable for your use case
 
 ---
 
@@ -133,7 +133,7 @@ python app.py --port 8080
 - Share link on LinkedIn, resume, portfolio
 - Works on any device (desktop, mobile, tablet)
 
-**Perfect for:**
+**suitable for:**
 - Job applications
 - Portfolio showcase
 - Sharing with colleagues
